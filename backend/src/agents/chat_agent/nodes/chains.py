@@ -1,0 +1,3 @@
+from langchain_classic.chains.combine_documents import create_stuff_documents_chain
+
+document_chain = create_stuff_documents_chain
